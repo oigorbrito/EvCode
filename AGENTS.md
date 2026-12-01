@@ -22,3 +22,13 @@ Before modifying code or documentation:
 8. Do not add any security, release, architecture, or compliance claim without versioned or externally verifiable supporting evidence.
 9. Prefer the smallest change that closes a documented gap. Do not add controls for appearance only.
 10. After material project changes, rerun the harness and tests.
+
+## EvCore Workspace Rules
+
+- **Canonical product name:** **EvCore** (Rust workspace `0.9.0` in `Cargo.toml`, binaries `evcore` and `orcacode`).
+- **Kernel protection:** `crates/harness-core` is the kernel. Do not edit it without explicit request and human review; propose changes as patches in `patch/harness-core/` when needed.
+- **Compatibility names:** Do not rename compatibility identifiers listed in `PROVENANCE.md` (`orca-harness-*`, `orcacode`, `ORCA_*`, `orcacode/` config/session/credential paths, `orcacode/<version>` user agent).
+- **Protected upstream & license files:** Do not alter `LICENSE`, `NOTICE`, `PROVENANCE.md`, `docs/releases/`, or `benchmarks/results/` evidence.
+- **File size gate:** Keep every `.rs` file in `crates/` under 600 lines (`ci/check-source-size.sh`, `scripts/audit_crates.py`).
+- **Release disabled:** No release channel is configured; `notes`, `prepare`, `tag`, `release`, `dist`, and `publish` targets remain disabled.
+- **Plans:** Store implementation plans in `docs/plan/` with status and date headers.

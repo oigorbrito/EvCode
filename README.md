@@ -1,11 +1,11 @@
-# Evidence-Driven Repository Template
+# EvCore (EvCode)
 
-This repository is a **starter harness**, not a claim of maturity or compliance.
+**A small, fast coding agent for your terminal, built on an embeddable Rust agent harness.**
 
-Its goal is to start any new repository (regardless of language or stack) with:
+This repository combines the **EvCore** Rust workspace (`crates/`, `Cargo.toml`, Apache-2.0) with an **evidence-driven verification harness** (`scripts/harness.py`, `policy/project-state.json`):
 
 - versioned engineering instructions and evidence rules;
-- a minimal executable verification command;
+- minimal executable verification commands (`python scripts/harness.py`, `cargo test --workspace`);
 - machine-readable project state;
 - explicit maturity/release triggers;
 - fail-closed reporting (`PASS`, `GAP`, `UNKNOWN_EXTERNAL`, `NOT_APPLICABLE`);
@@ -36,9 +36,11 @@ Or complete these steps manually:
 
 ## Project purpose
 
-**STATUS: UNDEFINED**
+**EvCore** is a terminal coding agent built on the **Orca Harness** kernel (baseline in [PROVENANCE.md](PROVENANCE.md)). It reads your repository, runs commands, edits files, and delegates work to parallel subagents with gated approvals.
 
-Describe the project here before implementation is considered established.
+- Workspace: Rust (`Cargo.toml`, `crates/*`), building `evcore` and the `orcacode` compatibility binary.
+- License and notices: Apache-2.0 in [LICENSE](LICENSE) and [NOTICE](NOTICE).
+- Architecture & roadmap: [docs/crate-diagram.md](docs/crate-diagram.md), [docs/ENGINEERING_ROADMAP_AUTH_AND_LOCAL_MODELS.md](docs/ENGINEERING_ROADMAP_AUTH_AND_LOCAL_MODELS.md).
 
 ## Basic usage
 

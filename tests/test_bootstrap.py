@@ -19,9 +19,15 @@ class BootstrapTests(unittest.TestCase):
         self.assertIn("Copyright (c) 2026 Example Maintainer", stub)
 
     def test_update_readme_replaces_template_placeholders(self):
+        template_readme = (
+            "# Evidence-Driven Repository Template\n\n"
+            "## Project purpose\n\n"
+            "**STATUS: UNDEFINED**\n\n"
+            "Describe the project here before implementation is considered established.\n"
+        )
         with tempfile.TemporaryDirectory() as tmpdir:
             tmp_readme = Path(tmpdir) / "README.md"
-            tmp_readme.write_text((ROOT / "README.md").read_text(encoding="utf-8"), encoding="utf-8")
+            tmp_readme.write_text(template_readme, encoding="utf-8")
 
             original_readme = b.README_FILE
             try:

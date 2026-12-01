@@ -34,3 +34,30 @@ dist/
 build/
 out/
 node_modules/
+target/
+
+# Generated benchmark / report artifacts
+compact_*.html
+compact_report*.json
+answer.txt
+benchmarks/results/**/*.json
+benchmarks/results/**/*.jsonl
+benchmarks/results/**/*.md
+benchmarks/results/**/*.txt
+benchmarks/results/**/*.csv
+!benchmarks/results/core-tools/
+!benchmarks/results/core-tools/accuracy.txt
+!benchmarks/results/core-tools/raw.txt
+!benchmarks/results/core-tools/measurements.json
+!benchmarks/results/core-tools/summary.json
+!benchmarks/results/core-tools/baseline.json
+!benchmarks/results/core-tools/comparison.json
+
+# GitBook / HonKit build output and local tooling
+docs/external/_book/
+docs/external/node_modules/
+.empryo
+
+# Coding agents & local working notes
+.claude
+/docs/internal/
